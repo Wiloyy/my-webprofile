@@ -70,7 +70,7 @@ export default function Login() {
                 type="button"
                 className="bg-transparent border border-white text-white px-3 py-1 mt-2 text-sm hover:bg-white hover:text-black transition-colors duration-300"
               >
-                Register
+                Registerrrrrrrrr
               </button>
             </Link>
           </div>
